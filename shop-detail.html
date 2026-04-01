@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Freshshop - Shop Detail</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+    <link href="style.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Top Bar -->
+    <div class="top-bar">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6">
+                    <p>Call US :- +11 900 800 100</p>
+                </div>
+                <div class="col-md-6 text-right">
+                    <a href="#">My Account</a>
+                    <a href="#">Our location</a>
+                    <a href="#">Contact Us</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-3">
+                    <div class="logo">
+                        <h1>Freshshop</h1>
+                    </div>
+                </div>
+                <div class="col-md-9">
+                    <nav class="main-menu">
+                        <ul>
+                            <li><a href="index.html">Home</a></li>
+                            <li><a href="about.html">About Us</a></li>
+                            <li class="dropdown">
+                                <a href="#" class="active">SHOP</a>
+                                <ul class="dropdown-menu">
+                                    <li><a href="shop.html">Sidebar Shop</a></li>
+                                    <li><a href="shop-detail.html" class="active">Shop Detail</a></li>
+                                    <li><a href="cart.html">Cart</a></li>
+                                    <li><a href="checkout.html">Checkout</a></li>
+                                    <li><a href="my-account.html">My Account</a></li>
+                                    <li><a href="wishlist.html">Wishlist</a></li>
+                                </ul>
+                            </li>
+                            <li><a href="gallery.html">Gallery</a></li>
+                            <li><a href="contact-us.html">Contact Us</a></li>
+                        </ul>
+                    </nav>
+                    <div class="cart-icon">
+                        <span>3</span>
+                        <i class="fas fa-shopping-cart"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Breadcrumb -->
+    <section class="breadcrumb">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-12">
+                    <h2>SHOP DETAIL</h2>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="shop.html">Shop</a></li>
+                        <li>Shop Detail</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Product Detail -->
+    <section class="product-detail">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6">
+                    <div class="product-images">
+                        <div class="main-image">
+                            <img src="https://template.xtramile.id/TWC/FreshShop/images/gallery-img-01.jpg" alt="Product" id="mainProductImage">
+                        </div>
+                        <div class="product-gallery">
+                            <img src="https://template.xtramile.id/TWC/FreshShop/images/gallery-img-01.jpg" alt="Product" onclick="changeImage(this.src)">
+                            <img src="https://template.xtramile.id/TWC/FreshShop/images/gallery-img-01.jpg" alt="Product" onclick="changeImage(this.src)">
+                            <img src="https://template.xtramile.id/TWC/FreshShop/images/gallery-img-01.jpg" alt="Product" onclick="changeImage(this.src)">
+                            <img src="https://template.xtramile.id/TWC/FreshShop/images/gallery-img-01.jpg" alt="Product" onclick="changeImage(this.src)">
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="product-info">
+                        <h1>Fresh Organic Apples</h1>
+                        <div class="rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="far fa-star"></i>
+                            <span>(4.0)</span>
+                        </div>
+                        <div class="price">
+                            <span class="current-price">$4.99</span>
+                            <span class="old-price">$6.99</span>
+                        </div>
+                        <p>Crispy and delicious apples from local farms. Perfect for snacking, baking, or adding to salads. These apples are grown organically without pesticides and are packed with nutrients and fiber.</p>
+                        
+                        <div class="quantity-selector">
+                            <button class="btn minus">-</button>
+                            <input type="number" value="1" min="1" max="10">
+                            <button class="btn plus">+</button>
+                        </div>
+                        
+                        <div class="product-actions">
+                            <button class="add-to-cart">Add to Cart</button>
+                            <button class="add-to-wishlist"><i class="far fa-heart"></i></button>
+                        </div>
+                        
+                        <div class="product-meta">
+                            <p><strong>SKU:</strong> FAP001</p>
+                            <p><strong>Category:</strong> Fruits</p>
+                            <p><strong>Availability:</strong> In Stock</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="row">
+                <div class="col-md-12">
+                    <div class="product-tabs">
+                        <ul class="nav nav-tabs">
+                            <li class="nav-item">
+                                <a class="nav-link active" data-toggle="tab" href="#description">Description</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" data-toggle="tab" href="#reviews">Reviews</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" data-toggle="tab" href="#shipping">Shipping</a>
+                            </li>
+                        </ul>
+                        <div class="tab-content">
+                            <div class="tab-pane fade show active" id="description">
+                                <h3>Product Description</h3>
+                                <p>Our fresh organic apples are hand-picked from local farms that follow sustainable farming practices. Each apple is carefully selected for its perfect ripeness, crisp texture, and sweet flavor.</p>
+                                <p>These apples are rich in dietary fiber, vitamin C, and various antioxidants. They make a perfect healthy snack for both children and adults. Enjoy them fresh, in salads, baked in pies, or juiced for a refreshing drink.</p>
+                                <h4>Nutritional Information</h4>
+                                <ul>
+                                    <li>Calories: 52 per 100g</li>
+                                    <li>Fiber: 2.4g</li>
+                                    <li>Vitamin C: 8% of daily value</li>
+                                    <li>Potassium: 3% of daily value</li>
+                                </ul>
+                            </div>
+                            <div class="tab-pane fade" id="reviews">
+                                <h3>Customer Reviews</h3>
+                                <div class="review">
+                                    <div class="review-header">
+                                        <strong>John Doe</strong>
+                                        <div class="rating">
+                                            <i class="fas fa-star"></i>
+                                            <i class="fas fa-star"></i>
+                                            <i class="fas fa-star"></i>
+                                            <i class="fas fa-star"></i>
+                                            <i class="fas fa-star"></i>
+                                        </div>
+                                    </div>
+                                    <p>Great quality apples! Very fresh and crispy. Will definitely buy again.</p>
+                                </div>
+                                <div class="review">
+                                    <div class="review-header">
+                                        <strong>Jane Smith</strong>
+                                        <div class="rating">
+                                            <i class="fas fa-star"></i>
+                                            <i class="fas fa-star"></i>
+                                            <i class="fas fa-star"></i>
+                                            <i class="fas fa-star"></i>
+                                            <i class="far fa-star"></i>
+                                        </div>
+                                    </div>
+                                    <p>Good apples, very organic taste. Packaging was excellent.</p>
+                                </div>
+                            </div>
+                            <div class="tab-pane fade" id="shipping">
+                                <h3>Shipping Information</h3>
+                                <p>We offer fast and reliable shipping for all our fresh products:</p>
+                                <ul>
+                                    <li>Standard Shipping: 3-5 business days</li>
+                                    <li>Express Shipping: 1-2 business days</li>
+                                    <li>Free shipping on orders over $100</li>
+                                    <li>All orders are carefully packaged to maintain freshness</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Related Products -->
+    <section class="related-products">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-12">
+                    <h2>Related Products</h2>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-md-3">
+                    <div class="product-card">
+                        <img src="https://via.placeholder.com/300x300" alt="Product">
+                        <h3>Organic Pears</h3>
+                        <div class="price">$5.99</div>
+                        <button class="add-to-cart">Add to Cart</button>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="product-card">
+                        <img src="https://via.placeholder.com/300x300" alt="Product">
+                        <h3>Fresh Oranges</h3>
+                        <div class="price">$4.49</div>
+                        <button class="add-to-cart">Add to Cart</button>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="product-card">
+                        <img src="https://via.placeholder.com/300x300" alt="Product">
+                        <h3>Sweet Grapes</h3>
+                        <div class="price">$6.99</div>
+                        <button class="add-to-cart">Add to Cart</button>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="product-card">
+                        <img src="https://via.placeholder.com/300x300" alt="Product">
+                        <h3>Fresh Bananas</h3>
+                        <div class="price">$2.99</div>
+                        <button class="add-to-cart">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4">
+                    <h4>About Freshshop</h4>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+                </div>
+                <div class="col-md-4">
+                    <h4>Information</h4>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="#">Customer Service</a></li>
+                        <li><a href="#">Our Sitemap</a></li>
+                        <li><a href="#">Terms & Conditions</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Delivery Information</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-4">
+                    <h4>Contact Us</h4>
+                    <p><i class="fas fa-map-marker-alt"></i> Address: Michael I. Days 3756 Preston Street Wichita, KS 67213</p>
+                    <p><i class="fas fa-phone"></i> Phone: <a href="tel:+1-888705770">+1-888 705 770</a></p>
+                    <p><i class="fas fa-envelope"></i> Email: <a href="mailto:info@freshshop.com">info@freshshop.com</a></p>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-md-12 text-center">
+                    <p>&copy; 2018 Freshshop Design By : <a href="https://html.design/">html design</a></p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+    <script>
+        function changeImage(src) {
+            document.getElementById('mainProductImage').src = src.replace('100x100', '600x600');
+        }
+    </script>
+</body>
+</html>

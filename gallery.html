@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Freshshop - Gallery</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+    <link href="style.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Top Bar -->
+    <div class="top-bar">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6">
+                    <p>Call US :- +11 900 800 100</p>
+                </div>
+                <div class="col-md-6 text-right">
+                    <a href="#">My Account</a>
+                    <a href="#">Our location</a>
+                    <a href="#">Contact Us</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-3">
+                    <div class="logo">
+                        <h1>Freshshop</h1>
+                    </div>
+                </div>
+                <div class="col-md-9">
+                    <nav class="main-menu">
+                        <ul>
+                            <li><a href="index.html">Home</a></li>
+                            <li><a href="about.html">About Us</a></li>
+                            <li class="dropdown">
+                                <a href="#">SHOP</a>
+                                <ul class="dropdown-menu">
+                                    <li><a href="shop.html"><i></i>Sidebar Shop</a></li>
+                                    <li><a href="shop-detail.html"><i></i>Shop Detail</a></li>
+                                    <li><a href="cart.html"><i></i>Cart</a></li>
+                                    <li><a href="checkout.html"><i></i>Checkout</a></li>
+                                    <li><a href="my-account.html"><i></i>My Account</a></li>
+                                    <li><a href="wishlist.html"><i></i>Wishlist</a></li>
+                                </ul>
+                            </li>
+                            <li><a href="gallery.html" class="active">Gallery</a></li>
+                            <li><a href="contact-us.html">Contact Us</a></li>
+                        </ul>
+                    </nav>
+                    <div class="cart-icon">
+                        <span>3</span>
+                        <i class="fas fa-shopping-cart"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Breadcrumb -->
+    <section class="breadcrumb">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-12">
+                    <h2>GALLERY</h2>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li>Gallery</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Content -->
+    <section class="gallery-section">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-12">
+                    <div class="gallery-header">
+                        <h3>Our Fresh Products Gallery</h3>
+                        <p>Explore our collection of fresh, organic produce</p>
+                    </div>
+                    
+                    <!-- Gallery Filter -->
+                    <div class="gallery-filter">
+                        <button class="filter-btn active" data-filter="all">All</button>
+                        <button class="filter-btn" data-filter="fruits">Fruits</button>
+                        <button class="filter-btn" data-filter="vegetables">Vegetables</button>
+                        <button class="filter-btn" data-filter="organic">Organic</button>
+                        <button class="filter-btn" data-filter="seasonal">Seasonal</button>
+                    </div>
+                    
+                    <!-- Gallery Grid -->
+                    <div class="gallery-grid">
+                        <div class="gallery-item" data-category="fruits">
+                            <div class="gallery-image">
+                                <img src="https://template.xtramile.id/TWC/FreshShop/images/gallery-img-07.jpg" alt="Fresh Apples">
+                                <div class="gallery-overlay">
+                                    <div class="overlay-content">
+                                        <h4>Fresh Apples</h4>
+                                        <p>Crispy and delicious</p>
+                                        <button class="view-image"><i class="fas fa-search-plus"></i></button>
+                                        <a href="shop-detail.html" class="view-product">View Product</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="gallery-item" data-category="vegetables">
+                            <div class="gallery-image">
+                                <img src="https://template.xtramile.id/TWC/FreshShop/images/gallery-img-02.jpg" alt="Organic Tomatoes">
+                                <div class="gallery-overlay">
+                                    <div class="overlay-content">
+                                        <h4>Organic Tomatoes</h4>
+                                        <p>Fresh from the farm</p>
+                                        <button class="view-image"><i class="fas fa-search-plus"></i></button>
+                                        <a href="shop-detail.html" class="view-product">View Product</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="gallery-item" data-category="vegetables">
+                            <div class="gallery-image">
+                                <img src="https://template.xtramile.id/TWC/FreshShop/images/gallery-img-01.jpg" alt="Fresh Carrots">
+                                <div class="gallery-overlay">
+                                    <div class="overlay-content">
+                                        <h4>Fresh Carrots</h4>
+                                        <p>Sweet and crunchy</p>
+                                        <button class="view-image"><i class="fas fa-search-plus"></i></button>
+                                        <a href="shop-detail.html" class="view-product">View Product</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="gallery-item" data-category="fruits organic">
+                            <div class="gallery-image">
+                                <img src="https://template.xtramile.id/TWC/FreshShop/images/gallery-img-02.jpg" alt="Organic Oranges">
+                                <div class="gallery-overlay">
+                                    <div class="overlay-content">
+                                        <h4>Organic Oranges</h4>
+                                        <p>Juicy and sweet</p>
+                                        <button class="view-image"><i class="fas fa-search-plus"></i></button>
+                                        <a href="shop-detail.html" class="view-product">View Product</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="gallery-item" data-category="vegetables organic">
+                            <div class="gallery-image">
+                                <img src="https://template.xtramile.id/TWC/FreshShop/images/gallery-img-03.jpg" alt="Green Lettuce">
+                                <div class="gallery-overlay">
+                                    <div class="overlay-content">
+                                        <h4>Green Lettuce</h4>
+                                        <p>Perfect for salads</p>
+                                        <button class="view-image"><i class="fas fa-search-plus"></i></button>
+                                        <a href="shop-detail.html" class="view-product">View Product</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="gallery-item" data-category="fruits seasonal">
+                            <div class="gallery-image">
+                                <img src="https://template.xtramile.id/TWC/FreshShop/images/gallery-img-06.jpg" alt="Sweet Grapes">
+                               
+                                <div class="gallery-overlay">
+                                    <div class="overlay-content">
+                                        <h4>Sweet Grapes</h4>
+                                        <p>Seasonal special</p>
+                                        <button class="view-image"><i class="fas fa-search-plus"></i></button>
+                                        <a href="shop-detail.html" class="view-product">View Product</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="gallery-item" data-category="vegetables">
+                            <div class="gallery-image">
+                                <img src="https://template.xtramile.id/TWC/FreshShop/images/gallery-img-11.jpg" alt="Fresh Broccoli">
+                                <div class="gallery-overlay">
+                                    <div class="overlay-content">
+                                        <h4>Fresh Broccoli</h4>
+                                        <p>Nutritious green</p>
+                                        <button class="view-image"><i class="fas fa-search-plus"></i></button>
+                                        <a href="shop-detail.html" class="view-product">View Product</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="gallery-item" data-category="fruits seasonal">
+                            <div class="gallery-image">
+                                <img src="https://template.xtramile.id/TWC/FreshShop/images/gallery-img-12.jpg" alt="Fresh Strawberries">
+                                <div class="gallery-overlay">
+                                    <div class="overlay-content">
+                                        <h4>Fresh Strawberries</h4>
+                                        <p>Sweet and red</p>
+                                        <button class="view-image"><i class="fas fa-search-plus"></i></button>
+                                        <a href="shop-detail.html" class="view-product">View Product</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="gallery-item" data-category="vegetables organic">
+                            <div class="gallery-image">
+                                <img src="https://template.xtramile.id/TWC/FreshShop/images/gallery-img-09.jpg" alt="Sweet Corn">
+                                <div class="gallery-overlay">
+                                    <div class="overlay-content">
+                                        <h4>Sweet Corn</h4>
+                                        <p>Fresh and sweet</p>
+                                        <button class="view-image"><i class="fas fa-search-plus"></i></button>
+                                        <a href="shop-detail.html" class="view-product">View Product</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Load More -->
+                    <div class="load-more">
+                        <button class="btn-secondary">Load More Images</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Image Modal -->
+    <div class="image-modal" id="imageModal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <img src="" alt="Gallery Image" id="modalImage">
+            <div class="modal-info">
+                <h3 id="modalTitle"></h3>
+                <p id="modalDescription"></p>
+                <a href="shop-detail.html" class="btn-primary">View Product</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4">
+                    <h4>About Freshshop</h4>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+                </div>
+                <div class="col-md-4">
+                    <h4>Information</h4>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="#">Customer Service</a></li>
+                        <li><a href="#">Our Sitemap</a></li>
+                        <li><a href="#">Terms & Conditions</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Delivery Information</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-4">
+                    <h4>Contact Us</h4>
+                    <p><i class="fas fa-map-marker-alt"></i> Address: Michael I. Days 3756 Preston Street Wichita, KS 67213</p>
+                    <p><i class="fas fa-phone"></i> Phone: <a href="tel:+1-888705770">+1-888 705 770</a></p>
+                    <p><i class="fas fa-envelope"></i> Email: <a href="mailto:info@freshshop.com">info@freshshop.com</a></p>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-md-12 text-center">
+                    <p>&copy; 2018 Freshshop Design By : <a href="https://html.design/">html design</a></p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+    <script>
+        $(document).ready(function() {
+            // Gallery Filter
+            $('.filter-btn').on('click', function() {
+                var filter = $(this).data('filter');
+                
+                $('.filter-btn').removeClass('active');
+                $(this).addClass('active');
+                
+                if (filter === 'all') {
+                    $('.gallery-item').show();
+                } else {
+                    $('.gallery-item').hide();
+                    $('.gallery-item[data-category*="' + filter + '"]').show();
+                }
+            });
+            
+            // Image Modal
+            $('.view-image').on('click', function() {
+                var item = $(this).closest('.gallery-item');
+                var imgSrc = item.find('img').attr('src');
+                var title = item.find('h4').text();
+                var description = item.find('p').text();
+                
+                $('#modalImage').attr('src', imgSrc);
+                $('#modalTitle').text(title);
+                $('#modalDescription').text(description);
+                $('#imageModal').fadeIn();
+            });
+            
+            $('.close-modal').on('click', function() {
+                $('#imageModal').fadeOut();
+            });
+            
+            $(window).on('click', function(e) {
+                if ($(e.target).is('#imageModal')) {
+                    $('#imageModal').fadeOut();
+                }
+            });
+        });
+    </script>
+</body>
+</html>

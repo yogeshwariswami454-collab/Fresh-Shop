@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Freshshop - My Account</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+    <link href="style.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Top Bar -->
+    <div class="top-bar">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6">
+                    <p>Call US :- +11 900 800 100</p>
+                </div>
+                <div class="col-md-6 text-right">
+                    <a href="#">My Account</a>
+                    <a href="#">Our location</a>
+                    <a href="#">Contact Us</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-3">
+                    <div class="logo">
+                        <h1>Freshshop</h1>
+                    </div>
+                </div>
+                <div class="col-md-9">
+                    <nav class="main-menu">
+                        <ul>
+                            <li><a href="index.html">Home</a></li>
+                            <li><a href="about.html">About Us</a></li>
+                            <li class="dropdown">
+                                <a href="#" class="active">SHOP</a>
+                                <ul class="dropdown-menu">
+                                    <li><a href="shop.html"><i></i>Sidebar Shop</a></li>
+                                    <li><a href="shop-detail.html"><i></i>Shop Detail</a></li>
+                                    <li><a href="cart.html"><i></i>Cart</a></li>
+                                    <li><a href="checkout.html"><i></i>Checkout</a></li>
+                                    <li><a href="my-account.html" class="active"><i></i>My Account</a></li>
+                                    <li><a href="wishlist.html"><i></i>Wishlist</a></li>
+                                </ul>
+                            </li>
+                            <li><a href="gallery.html">Gallery</a></li>
+                            <li><a href="contact-us.html">Contact Us</a></li>
+                        </ul>
+                    </nav>
+                    <div class="cart-icon">
+                        <span>3</span>
+                        <i class="fas fa-shopping-cart"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Breadcrumb -->
+    <section class="breadcrumb">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-12">
+                    <h2>MY ACCOUNT</h2>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li>My Account</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Account Content -->
+    <section class="account-section">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-3">
+                    <div class="account-sidebar">
+                        <div class="user-profile">
+                            <div class="profile-avatar">
+                                <i class="fas fa-user"></i>
+                            </div>
+                            <h3>John Doe</h3>
+                            <p>john.doe@email.com</p>
+                        </div>
+                        <nav class="account-nav">
+                            <ul>
+                                <li><a href="#dashboard" class="active"><i class="fas fa-tachometer-alt"></i> Dashboard</a></li>
+                                <li><a href="#orders"><i class="fas fa-shopping-bag"></i> Orders</a></li>
+                                <li><a href="#downloads"><i class="fas fa-download"></i> Downloads</a></li>
+                                <li><a href="#addresses"><i class="fas fa-map-marker-alt"></i> Addresses</a></li>
+                                <li><a href="#payment"><i class="fas fa-credit-card"></i> Payment Methods</a></li>
+                                <li><a href="#wishlist"><i class="fas fa-heart"></i> Wishlist</a></li>
+                                <li><a href="#settings"><i class="fas fa-cog"></i> Account Details</a></li>
+                                <li><a href="#logout"><i class="fas fa-sign-out-alt"></i> Logout</a></li>
+                            </ul>
+                        </nav>
+                    </div>
+                </div>
+                <div class="col-md-9">
+                    <div class="account-content">
+                        <!-- Dashboard -->
+                        <div id="dashboard" class="account-tab active">
+                            <h3>Dashboard</h3>
+                            <p>Hello <strong>John Doe</strong> (not John Doe? <a href="#">Log out</a>)</p>
+                            <p>From your account dashboard you can view your recent orders, manage your shipping and billing addresses, and edit your password and account details.</p>
+                            
+                            <div class="dashboard-stats">
+                                <div class="row">
+                                    <div class="col-md-4">
+                                        <div class="stat-card">
+                                            <i class="fas fa-shopping-bag"></i>
+                                            <h4>Total Orders</h4>
+                                            <p>12</p>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-4">
+                                        <div class="stat-card">
+                                            <i class="fas fa-heart"></i>
+                                            <h4>Wishlist Items</h4>
+                                            <p>5</p>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-4">
+                                        <div class="stat-card">
+                                            <i class="fas fa-dollar-sign"></i>
+                                            <h4>Total Spent</h4>
+                                            <p>$456.78</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="recent-orders">
+                                <h4>Recent Orders</h4>
+                                <div class="order-item">
+                                    <div class="order-info">
+                                        <h5>Order #1234</h5>
+                                        <p>Placed on March 15, 2024</p>
+                                    </div>
+                                    <div class="order-status">
+                                        <span class="status-delivered">Delivered</span>
+                                    </div>
+                                    <div class="order-total">
+                                        <strong>$45.99</strong>
+                                    </div>
+                                </div>
+                                <div class="order-item">
+                                    <div class="order-info">
+                                        <h5>Order #1233</h5>
+                                        <p>Placed on March 10, 2024</p>
+                                    </div>
+                                    <div class="order-status">
+                                        <span class="status-processing">Processing</span>
+                                    </div>
+                                    <div class="order-total">
+                                        <strong>$32.50</strong>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Orders -->
+                        <div id="orders" class="account-tab">
+                            <h3>My Orders</h3>
+                            <div class="orders-list">
+                                <div class="order-card">
+                                    <div class="order-header">
+                                        <div class="order-number">
+                                            <h4>Order #1234</h4>
+                                            <p>March 15, 2024</p>
+                                        </div>
+                                        <div class="order-status">
+                                            <span class="status-delivered">Delivered</span>
+                                        </div>
+                                    </div>
+                                    <div class="order-items">
+                                        <div class="order-product">
+                                            <img src="https://via.placeholder.com/60x60" alt="Product">
+                                            <div class="product-info">
+                                                <h5>Fresh Apples</h5>
+                                                <p>2x $4.99</p>
+                                            </div>
+                                            <span>$9.98</span>
+                                        </div>
+                                        <div class="order-product">
+                                            <img src="https://via.placeholder.com/60x60" alt="Product">
+                                            <div class="product-info">
+                                                <h5>Organic Tomatoes</h5>
+                                                <p>3x $3.49</p>
+                                            </div>
+                                            <span>$10.47</span>
+                                        </div>
+                                    </div>
+                                    <div class="order-footer">
+                                        <div class="order-total">
+                                            <strong>Total: $45.99</strong>
+                                        </div>
+                                        <div class="order-actions">
+                                            <button class="btn-secondary">View Details</button>
+                                            <button class="btn-secondary">Reorder</button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Account Details -->
+                        <div id="settings" class="account-tab">
+                            <h3>Account Details</h3>
+                            <form class="account-form">
+                                <div class="row">
+                                    <div class="col-md-6">
+                                        <div class="form-group">
+                                            <label>First Name</label>
+                                            <input type="text" class="form-control" value="John">
+                                        </div>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <div class="form-group">
+                                            <label>Last Name</label>
+                                            <input type="text" class="form-control" value="Doe">
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="form-group">
+                                    <label>Email Address</label>
+                                    <input type="email" class="form-control" value="john.doe@email.com">
+                                </div>
+                                <div class="form-group">
+                                    <label>Phone Number</label>
+                                    <input type="tel" class="form-control" value="+1 234 567 8900">
+                                </div>
+                                
+                                <h4>Password Change</h4>
+                                <div class="form-group">
+                                    <label>Current Password</label>
+                                    <input type="password" class="form-control">
+                                </div>
+                                <div class="form-group">
+                                    <label>New Password</label>
+                                    <input type="password" class="form-control">
+                                </div>
+                                <div class="form-group">
+                                    <label>Confirm New Password</label>
+                                    <input type="password" class="form-control">
+                                </div>
+                                
+                                <button type="submit" class="btn-primary">Save Changes</button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4">
+                    <h4>About Freshshop</h4>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+                </div>
+                <div class="col-md-4">
+                    <h4>Information</h4>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="#">Customer Service</a></li>
+                        <li><a href="#">Our Sitemap</a></li>
+                        <li><a href="#">Terms & Conditions</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Delivery Information</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-4">
+                    <h4>Contact Us</h4>
+                    <p><i class="fas fa-map-marker-alt"></i> Address: Michael I. Days 3756 Preston Street Wichita, KS 67213</p>
+                    <p><i class="fas fa-phone"></i> Phone: <a href="tel:+1-888705770">+1-888 705 770</a></p>
+                    <p><i class="fas fa-envelope"></i> Email: <a href="mailto:info@freshshop.com">info@freshshop.com</a></p>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-md-12 text-center">
+                    <p>&copy; 2018 Freshshop Design By : <a href="https://html.design/">html design</a></p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+    <script>
+        $(document).ready(function() {
+            $('.account-nav a').on('click', function(e) {
+                e.preventDefault();
+                var target = $(this).attr('href');
+                
+                $('.account-nav a').removeClass('active');
+                $(this).addClass('active');
+                
+                $('.account-tab').removeClass('active');
+                $(target).addClass('active');
+            });
+        });
+    </script>
+</body>
+</html>
